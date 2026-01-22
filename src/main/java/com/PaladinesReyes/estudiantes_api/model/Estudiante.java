@@ -61,10 +61,12 @@ public class Estudiante {
     }
 
     public String getCarrera() {
+
         return carrera;
     }
 
     public void setCarrera(String carrera) {
+
         this.carrera = carrera;
     }
 }

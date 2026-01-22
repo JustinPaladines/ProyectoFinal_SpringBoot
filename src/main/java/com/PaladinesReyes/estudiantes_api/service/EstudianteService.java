@@ -1,9 +1,10 @@
 package com.PaladinesReyes.estudiantes_api.service;
 
+
 import com.PaladinesReyes.estudiantes_api.model.Estudiante;
 import com.PaladinesReyes.estudiantes_api.repository.EstudianteRepository;
 import org.springframework.stereotype.Service;
-
+import com.PaladinesReyes.estudiantes_api.exception.RecursoNoEncontradoException;
 import java.util.List;
 
 
@@ -25,4 +26,11 @@ public class EstudianteService {
         return repository.save(estudiante);
     }
 
+    //Metodo de buscar por id junto a la excepcion personalizada que lanzara como mensaje "Estudiante con id X no encontrado"
+    //en caso de que el id no exista
+    public Estudiante buscarPorId(long id){
+
+        return repository.findById(id).orElseThrow(() -> new RecursoNoEncontradoException("Estudiante con id: " + id + " ,no encontrado."));
+
+    }
 }

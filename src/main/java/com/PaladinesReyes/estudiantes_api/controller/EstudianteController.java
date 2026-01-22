@@ -18,14 +18,23 @@ public class EstudianteController {
         this.service = service;
     }
 
+    //Colocaremos el endpoint para listar(leer) a todos los estudiantes que se encuentren en la base de datos
     @GetMapping
     public List<Estudiante> listar() {
         return service.listarTodos();
     }
 
+    //Colocaremos el endpoint para crear estudiantes en la base de datos
     @PostMapping
     @ResponseStatus(HttpStatus.CREATED)
     public Estudiante crear(@Valid @RequestBody Estudiante estudiante) {
         return service.guardar(estudiante);
     }
+
+    //Colocaremos el endpoint para buscar por id
+    @GetMapping("/{id}")
+    public Estudiante obtenerPorId(@PathVariable long id){
+        return service.buscarPorId(id);
+    }
+
 }
