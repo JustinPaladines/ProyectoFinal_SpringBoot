@@ -33,4 +33,11 @@ public class EstudianteService {
         return repository.findById(id).orElseThrow(() -> new RecursoNoEncontradoException("Estudiante con id: " + id + " ,no encontrado."));
 
     }
+
+    //Metodo para eliminar
+    public void eliminar(Long id) {
+        Estudiante existente = buscarPorId(id);
+        repository.delete(existente);
+    }
+
 }
