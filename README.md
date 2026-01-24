@@ -21,7 +21,27 @@ https://proyectofinalspringboot-production.up.railway.app/api/estudiantes
 | `DELETE` | `/api/estudiantes/{id}` | Eliminar |
 
 ## Postman Collection
-[Descargar]
+Descargar
 (API Estudiantes.postman_collection.json)
+
+## INSTRUCCIONES PARA EJECUTAR
+
+Descargar colección: postman-collection.json
+
+Abrir Postman
+
+File → Import → Seleccionar archivo JSON
+
+Seleccionar colección "API Estudiantes"
+
+Click en algun request (Verificar y modificar para realizar peticiones)
+
+## Características
+5 endpoints CRUD completos
+Arquitectura Controller-Service-Repository
+Validaciones (@NotBlank, @Email, @Min/@Max)
+ControllerAdvice + errores personalizados
+JPA + MySQL (Railway)
+Despliegue automático GitHub → Railway
 
 
