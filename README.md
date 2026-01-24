@@ -38,10 +38,14 @@ Click en algun request (Verificar y modificar para realizar peticiones)
 
 ## Características
 5 endpoints CRUD completos
-Arquitectura Controller-Service-Repository
-Validaciones (@NotBlank, @Email, @Min/@Max)
-ControllerAdvice + errores personalizados
-JPA + MySQL (Railway)
-Despliegue automático GitHub → Railway
 
+Arquitectura Controller-Service-Repository
+
+Validaciones (@NotBlank, @Email, @Min/@Max)
+
+ControllerAdvice + errores
+
+JPA + MySQL (Railway)
+
+Despliegue automático GitHub → Railway
 
