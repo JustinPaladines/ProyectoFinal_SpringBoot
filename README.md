@@ -21,7 +21,7 @@ https://proyectofinalspringboot-production.up.railway.app/api/estudiantes
 | `DELETE` | `/api/estudiantes/{id}` | Eliminar |
 
 ## Postman Collection
-[![Run in Postman](https://run.pstmn.io/button.svg)](postman-collection.json)
-[Descargar](postman-collection.json)
+[![Run in Postman](https://run.pstmn.io/button.svg)](API Estudiantes.postman_collection.json)
+[Descargar](API Estudiantes.postman_collection.json)
 
 
